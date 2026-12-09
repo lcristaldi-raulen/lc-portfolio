@@ -1,6 +1,6 @@
 // Generated from data/*.csv by build/build.py. Do not edit by hand.
 window.APP_SNAPSHOT = {
-"asOf": "2026-12-08",
+"asOf": "2026-12-09",
 "source": "LC_CV_Dataset.xlsx",
 "tables": {
 "profile": [
@@ -1643,6 +1643,16 @@ window.APP_SNAPSHOT = {
 "host_role": "TUG Speaker (private)",
 "url": null,
 "thumbnail_url": null
+},
+{
+"webinar_id": 23,
+"title": "Tableau Data Apps with Kirk Munroe",
+"title_full": "Charleston TUG | Tableau Data Apps: Securely vibe code apps with governed data in Tableau (featuring Kirk Munroe, Tableau Visionary)",
+"publish_date": "2026-11-19",
+"topic": "AI & Advanced Analytics",
+"host_role": "TUG Host",
+"url": "https://www.youtube.com/watch?v=DFid5LCCvq4",
+"thumbnail_url": "thumbs/chs-tug-2026-11-tableau-data-apps.jpg"
 }
 ],
 "vizzes": [
@@ -2077,10 +2087,10 @@ window.APP_SNAPSHOT = {
 },
 {
 "badge_id": 6,
-"badge": "Trailhead Mountaineer",
+"badge": "Trailhead Expeditioner",
 "issuer": "Salesforce Trailhead",
 "badge_category": "Community",
-"image_url": "badges/trailhead-mountaineer.png",
+"image_url": "badges/trailhead-expeditioner.png",
 "url": "https://www.salesforce.com/trailblazer/laurencristaldi",
 "sort_order": 6
 }

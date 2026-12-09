@@ -65,7 +65,7 @@
       var role = str(r.host_role);
       return { label: r.title, start: isoDate(r.publish_date), group: r.topic, url: r.url || null,
         image: opts.thumbnails ? (r.thumbnail_url || null) : null,
-        detail: role === 'TUG Co-presenter' ? 'TUG · CO' : (/TUG/.test(role) ? 'TUG' : null) };
+        detail: role === 'TUG Co-presenter' ? 'TUG · CO' : role === 'TUG Host' ? 'TUG · HOST' : (/TUG/.test(role) ? 'TUG' : null) };
     });
 
     var vizzes = (t.vizzes || []).filter(function (r) { return r.title; });

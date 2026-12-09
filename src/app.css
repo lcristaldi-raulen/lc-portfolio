@@ -22,7 +22,7 @@ body{font-family:'Poppins',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;c
 .lcp-cell{display:flex;flex-direction:column;min-width:0}
 .lcp-chart{flex:1 1 auto;min-width:0}
 .span12{grid-column:span 12}.span7{grid-column:span 7}.span6{grid-column:span 6}.span5{grid-column:span 5}
-.h-tools .lcp-chart{height:auto}.h-tools .ck-card{height:auto}.h-md .lcp-chart{height:340px}.h-lg .lcp-chart{height:440px}.h-ms .lcp-chart{height:560px}
+.h-tools .lcp-chart{height:auto}.h-tools .ck-card{height:auto}.h-md .lcp-chart{height:340px}.h-lg .lcp-chart{height:440px}.h-ms .lcp-chart{height:640px}
 .lcp-foot{font-size:11px;color:#9ca3af;margin-top:24px;text-align:center}
 @media (max-width:980px){
   .lcp-hero{grid-template-columns:150px 1fr}.lcp-ring{width:150px;height:150px}.lcp-badges{grid-column:1 / -1;width:100%;height:84px}
@@ -30,4 +30,7 @@ body{font-family:'Poppins',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;c
 @media (max-width:760px){
   .span7,.span6,.span5{grid-column:span 12}
   .lcp-hero{grid-template-columns:1fr;justify-items:start}.lcp-kpi{height:auto;min-height:240px}
+  .h-ms .lcp-chart{height:740px}
 }
+@media (max-width:640px){.h-ms .lcp-chart{height:1150px}}
+@media (max-width:480px){.h-ms .lcp-chart{height:1600px}}
